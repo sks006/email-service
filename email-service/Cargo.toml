@@ -1,0 +1,7 @@
+[package]
+name = "email-service"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+share-models = { path = "../share-models" }  # FIXED: "share-models" not "shared-models"

@@ -1,0 +1,8 @@
+[package]
+name = "share-frontend"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Add your frontend dependencies here
+share-models = { path = "../share-models" }
